@@ -38,9 +38,9 @@
 | 1 | 38% | Много и чести покупки, най-големи лимити |
 | 2 | 34% | Почти без покупки, теглене на пари в брой |
 
-![cluster_profiles](Figures/cluster_profiles.png)
+![cluster_profiles](Figures/Images_010.png)
 
-![cluster_projection](Figures/cluster_projection.png)
+![cluster_projection](Figures/Images_009.png)
 
 ## Ограничения
 
