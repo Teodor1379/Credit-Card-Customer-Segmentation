@@ -1,0 +1,2 @@
+model,clusters,smallest,largest,noise,silhouette,davies_bouldin,calinski_harabasz,adjusted_rand_score
+KMeans,3,398,499,0.0,0.21806058083011862,1.7047047442368484,356.44252145058954,0.8951214167381563

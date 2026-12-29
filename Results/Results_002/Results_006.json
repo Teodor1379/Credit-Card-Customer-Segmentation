@@ -1,0 +1,9 @@
+{
+    "best": "MiniBatchKMeans",
+    "close": [
+        "KMeans",
+        "MiniBatchKMeans"
+    ],
+    "selected": "KMeans",
+    "tolerance": 0.02
+}

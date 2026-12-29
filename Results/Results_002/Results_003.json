@@ -1,0 +1,30 @@
+{
+    "KMeans": {
+        "n_clusters": 3,
+        "n_init": 10
+    },
+    "MiniBatchKMeans": {
+        "batch_size": 256,
+        "n_clusters": 3
+    },
+    "BisectingKMeans": {
+        "bisecting_strategy": "biggest_inertia",
+        "n_clusters": 3
+    },
+    "AgglomerativeClustering": {
+        "linkage": "ward",
+        "n_clusters": 3
+    },
+    "Birch": {
+        "n_clusters": 3,
+        "threshold": 0.5
+    },
+    "GaussianMixture": {
+        "covariance_type": "tied",
+        "n_components": 5
+    },
+    "DBSCAN": {
+        "eps": 0.75,
+        "min_samples": 20
+    }
+}

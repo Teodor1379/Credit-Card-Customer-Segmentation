@@ -1,0 +1,15 @@
+{
+    "rows": 8950,
+    "columns": 17,
+    "features": 15,
+    "customers": 8950,
+    "duplicates": 0,
+    "impossible": 8,
+    "impossible_max": 1.5,
+    "missing_minimum": 313,
+    "missing_limit": 1,
+    "missing_zero_payments": 240,
+    "full_tenure": 0.8473743016759776,
+    "tenure_min": 6,
+    "tenure_max": 12
+}
